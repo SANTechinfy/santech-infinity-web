@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+  body {
+    @apply bg-cloud font-sans text-slate-700 antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display text-navy;
+    text-wrap: balance;
+  }
+  ::selection {
+    background: rgba(20, 184, 166, 0.28);
+  }
+  :focus-visible {
+    outline: 2px solid #0084ff;
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  [id] {
+    scroll-margin-top: 88px;
+  }
+}
+
+@layer components {
+  .container-site {
+    @apply mx-auto w-full max-w-site px-5 sm:px-8;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full px-6 py-3 text-[15px] font-semibold transition duration-200 ease-out focus-visible:outline-offset-4 motion-safe:active:scale-[.98];
+  }
+  .btn-primary {
+    @apply btn bg-infinity text-white shadow-glow hover:bg-growth hover:shadow-[0_10px_30px_-10px_rgba(20,184,166,.7)];
+  }
+  .btn-glass {
+    @apply btn border border-white/25 bg-white/5 text-white backdrop-blur-md hover:border-white/50 hover:bg-white/10;
+  }
+  .btn-outline {
+    @apply btn border border-line bg-white text-navy hover:border-navy/30 hover:shadow-soft;
+  }
+  .eyebrow {
+    @apply inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em];
+  }
+  .glass {
+    @apply border border-white/15 bg-white/[0.06] backdrop-blur-md;
+  }
+  .card {
+    @apply rounded-2xl border border-line bg-white;
+  }
+  .dot-grid {
+    background-image: radial-gradient(rgba(255, 255, 255, 0.09) 1px, transparent 1px);
+    background-size: 28px 28px;
+  }
+  .dot-grid-dark {
+    background-image: radial-gradient(rgba(7, 11, 20, 0.07) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+  .mask-radial {
+    -webkit-mask-image: radial-gradient(ellipse at 60% 40%, #000 20%, transparent 72%);
+    mask-image: radial-gradient(ellipse at 60% 40%, #000 20%, transparent 72%);
+  }
+  .text-gradient-innovation {
+    @apply bg-grad-innovation bg-clip-text text-transparent;
+  }
+}
+
+@layer utilities {
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}

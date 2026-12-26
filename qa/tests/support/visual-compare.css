@@ -1,0 +1,6 @@
+/* Applied only to visual comparisons: hides overlays the hosting platform adds, so only the website's own design is compared. */
+#nl-badge-frame,
+iframe[id^='nl-'],
+netlify-drawer {
+  visibility: hidden !important;
+}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" width="600" height="320" role="img" aria-labelledby="santech-dark-title">
+  <title id="santech-dark-title">SANTech Infinity — 02 Dark Mode Lockup</title>
+  <defs>
+    <linearGradient id="st-teal-dark" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00BFA5"/>
+      <stop offset="60%" stop-color="#00E6C3"/>
+      <stop offset="100%" stop-color="#5EEAD4"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="320" fill="#FFFFFF"/>
+  <g id="santech-mark-dark" transform="translate(110, 14) scale(0.95)">
+    <path fill="#FFFFFF" d="M 188.99 60.48 A 74.00 74.00 0 1 0 186.78 161.87 L 216.00 114.50 L 167.22 152.57 A 54.00 54.00 0 1 1 174.13 73.87 Z"/>
+    <path fill="#FFFFFF" d="M 211.01 159.52 A 74.00 74.00 0 1 0 213.22 58.13 L 184.00 105.50 L 232.78 67.43 A 54.00 54.00 0 1 1 225.87 146.13 Z"/>
+    <path fill="url(#st-teal-dark)" d="M 271.00 101.00 L 211.00 101.00 L 205.00 107.50 L 216.00 114.50 L 186.78 161.87 Z"/>
+    <path fill="url(#st-teal-dark)" d="M 129.00 119.00 L 189.00 119.00 L 195.00 112.50 L 184.00 105.50 L 213.22 58.13 Z"/>
+  </g>
+  <text x="300" y="274" text-anchor="middle"
+        font-family="'Montserrat', 'Plus Jakarta Sans', 'Helvetica Neue', Arial, sans-serif"
+        font-size="54" font-weight="700" letter-spacing="-1.0" fill="#FFFFFF">SANTech Infinity</text>
+</svg>

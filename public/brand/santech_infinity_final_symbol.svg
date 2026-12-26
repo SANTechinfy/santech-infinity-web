@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220" role="img" aria-labelledby="santech-symbol-title">
+  <title id="santech-symbol-title">SANTech Infinity — Finalized S-Infinity Symbol Mark</title>
+  <defs>
+    <linearGradient id="st-growth-teal" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="60%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+  </defs>
+  <g id="santech-infinity-symbol">
+    <!-- Outer Interlocking Obsidian Navy Loops (180° rotational symmetry) -->
+    <path fill="#070B14" d="M 188.99 60.48 A 74.00 74.00 0 1 0 186.78 161.87 L 216.00 114.50 L 167.22 152.57 A 54.00 54.00 0 1 1 174.13 73.87 Z"/>
+    <path fill="#070B14" d="M 211.01 159.52 A 74.00 74.00 0 1 0 213.22 58.13 L 184.00 105.50 L 232.78 67.43 A 54.00 54.00 0 1 1 225.87 146.13 Z"/>
+    <!-- Inner Bidirectional Growth Teal Lightning Arrow-Blades -->
+    <path fill="url(#st-growth-teal)" d="M 271.00 101.00 L 211.00 101.00 L 205.00 107.50 L 216.00 114.50 L 186.78 161.87 Z"/>
+    <path fill="url(#st-growth-teal)" d="M 129.00 119.00 L 189.00 119.00 L 195.00 112.50 L 184.00 105.50 L 213.22 58.13 Z"/>
+  </g>
+</svg>

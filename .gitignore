@@ -1,0 +1,13 @@
+node_modules/
+dist/
+dist-ssr/
+dist-single/
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.netlify/
+.env
+.env.*
+*.zip

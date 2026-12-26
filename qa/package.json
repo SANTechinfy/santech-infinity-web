@@ -1,0 +1,21 @@
+{
+  "name": "santech-infinity-qa",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Read-only Playwright inspection and visual testing for the SANTech Infinity website. Kept separate from the production app.",
+  "type": "module",
+  "scripts": {
+    "setup": "cross-env NODE_USE_SYSTEM_CA=1 playwright install chromium",
+    "test": "playwright test",
+    "test:live": "cross-env QA_BASE_URL=https://santechinfy.com playwright test",
+    "test:local": "npm --prefix .. run build && cross-env QA_BASE_URL=http://127.0.0.1:4173 QA_VISUAL=1 playwright test",
+    "test:visual": "cross-env QA_VISUAL=1 playwright test --grep @pages",
+    "baseline": "cross-env QA_VISUAL=1 playwright test --grep @pages --update-snapshots",
+    "serve:local": "node tools/serve-dist.mjs ../dist 4173",
+    "report": "node tools/open-report.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "cross-env": "^10.1.0"
+  }
+}
